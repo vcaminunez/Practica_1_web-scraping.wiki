@@ -9,7 +9,7 @@ Ficheros, carpetas y descripción de los mismos:
               
 
 * datos_indices(24-10-2018).csv: es el fichero que continene los datos obtenidos el día 24-10-2018
-* Un conjunto de imagenes de la evolución de los índices bursátiles de un día en concreto. Los ficheros siguen esta nomenclatura: Grafico + nombre bolsa + fecha
+* Un conjunto de imagenes de la evolución de los los puntos de diferentes bolsas a lo largo de un día en concreto. Los ficheros siguen esta nomenclatura: 'Grafico' + 'nombre bolsa' + '(fecha)'
 
 
 
